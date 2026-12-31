@@ -15,7 +15,6 @@
 ![Tailwind-Css](https://img.shields.io/badge/-Tailwind%20CSS-000000?style=flat&logo=tailwindcss)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-000000?style=flat&logo=javascript)
 <!-- ![TypeScript](https://img.shields.io/badge/-TypeScript-000000?style=flat&logo=TypeScript) -->
-![Figma](https://img.shields.io/badge/-Figma-000000?style=flat&logo=figma)
 ![React](https://img.shields.io/badge/-React-000000?style=flat&logo=react)
 <!--![NextJs](https://img.shields.io/badge/-NextJs-000000?style=flat&logo=Next.js)
 ![Firebase](https://img.shields.io/badge/-Firebase-000000?style=flat&logo=firebase)
